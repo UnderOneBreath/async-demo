@@ -1,0 +1,26 @@
+experiment,mode,n,limit,workers,delay_ms,median_s,rps,failed,python,os,cpu_count
+scale,sync,10,,,500,5.159,1.94,0,3.11.2,Windows 10.0.26200,16
+scale,threads,10,,100,500,0.524,19.09,0,3.11.2,Windows 10.0.26200,16
+scale,async_aiohttp,10,100,,500,0.51,19.62,0,3.11.2,Windows 10.0.26200,16
+scale,async_httpx,10,100,,500,0.555,18.01,0,3.11.2,Windows 10.0.26200,16
+scale,sync,50,,,500,25.717,1.94,0,3.11.2,Windows 10.0.26200,16
+scale,threads,50,,100,500,0.567,88.18,0,3.11.2,Windows 10.0.26200,16
+scale,async_aiohttp,50,100,,500,0.553,90.49,0,3.11.2,Windows 10.0.26200,16
+scale,async_httpx,50,100,,500,0.717,69.76,0,3.11.2,Windows 10.0.26200,16
+scale,sync,100,,,500,51.14,1.96,0,3.11.2,Windows 10.0.26200,16
+scale,threads,100,,100,500,0.616,162.42,0,3.11.2,Windows 10.0.26200,16
+scale,async_aiohttp,100,100,,500,0.591,169.3,0,3.11.2,Windows 10.0.26200,16
+scale,async_httpx,100,100,,500,0.989,101.09,0,3.11.2,Windows 10.0.26200,16
+scale,sync,500,,,500,256.1,1.95,0,3.11.2,Windows 10.0.26200,16
+scale,threads,500,,100,500,2.82,177.29,0,3.11.2,Windows 10.0.26200,16
+scale,async_aiohttp,500,100,,500,2.688,186.0,0,3.11.2,Windows 10.0.26200,16
+scale,async_httpx,500,100,,500,12.819,39.0,71,3.11.2,Windows 10.0.26200,16
+semaphore,async,500,1,,500,254.857,1.96,0,3.11.2,Windows 10.0.26200,16
+semaphore,async,500,5,,500,51.286,9.75,0,3.11.2,Windows 10.0.26200,16
+semaphore,async,500,20,,500,12.808,39.04,0,3.11.2,Windows 10.0.26200,16
+semaphore,async,500,100,,500,2.669,187.32,0,3.11.2,Windows 10.0.26200,16
+trap,async+time.sleep,10,100,,500,5.522,1.81,0,3.11.2,Windows 10.0.26200,16
+trap,async+asyncio.sleep,10,100,,500,1.021,9.79,0,3.11.2,Windows 10.0.26200,16
+cpu,sequential,8,,1,,8.2,0.98,0,3.11.2,Windows 10.0.26200,16
+cpu,asyncio,8,,1,,8.014,1.0,0,3.11.2,Windows 10.0.26200,16
+cpu,processes,8,,8,,3.134,2.55,0,3.11.2,Windows 10.0.26200,16
